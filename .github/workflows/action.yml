@@ -2,8 +2,9 @@ name: Check Markdown links
 
 on:
    push:
+   workflow_dispatch:
    schedule:
-     - cron: "45 14 9 * *"
+     - cron: "*/5 * * * *"
 
 jobs:
   linkChecker:
