@@ -3,7 +3,7 @@ name: Check Markdown links
 on:
    push:
    schedule:
-     - cron: "30 14 9 * *"
+     - cron: "45 14 9 * *"
 
 jobs:
   linkChecker:
