@@ -2,6 +2,8 @@ name: Check Markdown links
 
 on:
    push:
+   schedule:
+     - cron: "14 10 9 * *"
 
 jobs:
   linkChecker:
@@ -27,4 +29,4 @@ jobs:
         with:
           title: Link Checker Report
           content-filepath: ./lychee/out.md
-          labels: report, automated issue        
+          labels: report, automated issue       
